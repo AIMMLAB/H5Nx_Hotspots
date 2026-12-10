@@ -57,7 +57,6 @@ matplotlib
 pathlib
 ```
 
-Additional packages may be required depending on the specific preprocessing, modeling, and visualization scripts.
 
 ---
 
