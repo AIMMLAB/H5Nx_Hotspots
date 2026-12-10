@@ -183,7 +183,7 @@ def calculate_permutation_importance(model, X_train, X_test, y_train, y_test):
 def calculate_contribution_level(X_train, X_test, y_train, y_test, var, total_AUC, model):
    X_train_dropped = X_train.drop(var, axis=1, inplace=False)
    X_test_dropped = X_test.drop(var, axis=1, inplace=False)
-   model = copy.deepcopy(model)
+   model = deepcopy(model)
    model.fit(X_train_dropped, y_train)
    y_pred= model.predict(X_test_dropped)
    # Calculate AUC
