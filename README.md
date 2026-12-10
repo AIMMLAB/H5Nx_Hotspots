@@ -42,7 +42,7 @@ Data from **2024** were used as an independent temporal validation period to eva
 
 The analysis was implemented in Python.
 
-The required Python packages are listed in `requirements.txt`. Key packages used in the analysis include:
+Key packages used in the analysis include:
 
 ```text
 numpy
